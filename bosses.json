@@ -1,0 +1,22 @@
+{
+  "kundun": {
+    "name": "Kundun",
+    "respawn_minutes": 360,
+    "image": "images/kundun.png"
+  },
+  "selupan": {
+    "name": "Selupan",
+    "respawn_minutes": 720,
+    "image": "images/selupan.png"
+  },
+  "medusa": {
+    "name": "Medusa",
+    "respawn_minutes": 480,
+    "image": "images/medusa.png"
+  },
+  "nightmare": {
+    "name": "Nightmare",
+    "respawn_minutes": 2880,
+    "image": "images/nightmare.png"
+  }
+}

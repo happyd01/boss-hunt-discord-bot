@@ -1,0 +1,38 @@
+{
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "boss_timer_channel_id": 0,
+  "boss_alert_channel_id": 0,
+  "alert_before_minutes": 5,
+  "timezones": {
+    "TH": {
+      "label": "🇹🇭 ไทย",
+      "offset_hours": 7,
+      "tz_name": "Asia/Bangkok"
+    },
+    "PH": {
+      "label": "🇵🇭 ฟิลิปปินส์",
+      "offset_hours": 8,
+      "tz_name": "Asia/Manila"
+    },
+    "RU": {
+      "label": "🇷🇺 มอสโก",
+      "offset_hours": 3,
+      "tz_name": "Europe/Moscow"
+    }
+  },
+  "default_timezone": "TH",
+  "canvas": {
+    "width": 520,
+    "card_height": 110,
+    "image_width": 100,
+    "spacer_height": 3,
+    "bg_color": "#1a1b1e",
+    "spacer_color": "#0d0d0f",
+    "text_color": "#dbdee1",
+    "label_color": "#6d6f78",
+    "green": "#23a55a",
+    "orange": "#faa61a",
+    "gray": "#4e5058",
+    "accent_width": 4
+  }
+}
